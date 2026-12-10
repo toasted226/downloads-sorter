@@ -4,7 +4,7 @@ Is your downloads folder constantly filled to the brim with files upon files, so
 
 ## Configuration
 
-This can be configured with a small JSON configuration file in the program directory. 
+This can be configured with a small JSON configuration file in the program directory, named `config.json`. 
 An example configuration looks like this:
 ```json
 {
